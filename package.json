@@ -1,0 +1,19 @@
+{
+  "name": "smartfarm",
+  "version": "1.0.0",
+  "description": "Raspberry Pi 기반 스마트팜 프로젝트",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "socket.io": "^4.7.1",
+    "axios": "^1.4.0",
+    "cors": "^2.8.5",
+    "body-parser": "^1.20.2"
+  }
+}
